@@ -1,0 +1,4 @@
+Welcome to the canon wiki!
+The PIXMA PRO-10 shares technology with the rest of the PIXMA PRO line utilizing the Optimum Image Generating System to ensure what you envision is exactly what you get
+The combination of Pigment based inks and Chroma Optimizer adds uniform glossiness, a wide color gamut and dense blacks for the satisfaction of the professional user
+The Optimum Image Generating System reproduces colors as you intend them by logically selecting the optimum ink combination and placement.  and download the link from [canon.com/ijsetup | www.canon.com/ijsetup](https://installprint.com/canon-com-ijsetup) 
